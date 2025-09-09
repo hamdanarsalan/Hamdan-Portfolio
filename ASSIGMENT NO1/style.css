@@ -1,0 +1,44 @@
+*{
+    background-color:rgba(175, 238, 238, 0.611);
+}
+
+h1{
+    color: #000;
+    text-align: center;
+    font-weight: 900;
+    text-decoration: black;
+    text-transform: uppercase;
+    background-color: azure;
+}
+div{
+    color: rgba(0, 0, 255, 0.551);
+    text-align: left;
+}
+p{
+color: rgba(222, 184, 135, 0.402);
+line-height: 50px;
+background-color: seagreen;
+}
+h2{
+    color: rgb(255, 0, 0);
+    text-align: left;
+    font-weight: 500;
+    text-decoration: solid;
+    background-color: aquamarine;
+    text-decoration: seashell;
+}
+div{
+    color:black;
+    background-color: darkcyan;
+    text-transform: uppercase;
+    text-align: left;
+    
+}
+p{
+    color: black;
+    background-color:rgba(169, 169, 169, 0.58);
+}
+video{
+    background-color: darkolivegreen; font-size: larger;
+
+}
